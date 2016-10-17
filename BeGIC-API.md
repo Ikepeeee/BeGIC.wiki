@@ -1,1 +1,0 @@
-BeGIC API 公開
