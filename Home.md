@@ -1,4 +1,5 @@
 #BeGICとは
+![キャンバスイメージ](https://github.com/Ikepeeee/BeGIC/blob/master/doc/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8/canvas_image.jpg)<br>
 BeGIC(Beginner's Graphical Instruction Code)
 は初心者向けに設計されたプログラミング言語です。
 直観的なコーディングをサポートし、難解な概念は徹底的に排除されています。
