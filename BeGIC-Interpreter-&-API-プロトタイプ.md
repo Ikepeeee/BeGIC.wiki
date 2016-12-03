@@ -16,6 +16,7 @@
 * スレッド操作コマンドsleepの追加。
 * REPL(Read Eval Print Loop)機能の追加。
 * BeGIC標準ブロックおよび定数『BeGIC fixtures』追加。実行前にfixturesフォルダ配下のBeGICソースを読み込みを行う。
+* インタープリタと描写処理を分けマルチスレッド化。(Queueを用いて順番に描写を行う。)
 
 ##最新の更新内容
 * 各種構文(for, loop, while, if)の実装。
