@@ -25,7 +25,7 @@
 * コレクション代入（hash["a"]などに代入するとき）のバグ修正。
 
 ##最新のビルド
-* BeGIC version 0.0.1 (2016/11/13) <br>
+* BeGIC version 0.0.1 (2016/12/04) <br>
 [begic-0_0_1.zip](https://github.com/Ikepeeee/BeGIC/raw/master/build/begic/interpreter/prototype/0_0_1/begic-0_0_1.zip) (Windows 32bit/64bit)
 
 
