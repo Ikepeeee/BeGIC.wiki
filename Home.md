@@ -14,12 +14,12 @@ BeGICには以下の特徴があります。
 利用者はプログラミング言語自体の学習コストを最小限に抑えることができ、
 コンピュータへ命令することの本質を簡単に習得することができます。
 
-#サンプル
+# サンプル
     puts "Hello BeGIC!"
     window(0,0),(500,500)
     line(10,10),(400,400)
 
-#情報
+# 情報
 インタープリタのプロトタイプのリリース情報は
-[こちら](https://github.com/Ikepeeee/BeGIC/wiki/BeGIC-Interpreter-&-API-%E3%83%97%E3%83%AD%E3%83%88%E3%82%BF%E3%82%A4%E3%83%97)
+[こちら](https://github.com/Ikepeeee/BeGIC/wiki/BeGIC-Interpreter-&-API-%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9)
 です。
